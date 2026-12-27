@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "1.2.0",
+  "versionCode": 121,
+  "versionName": "1.2.1",
   "apkUrl": "https://github.com/walkinpa9-sketch/wokibeat-releases/releases/latest",
-  "notes": "Versión 1.2.0: Créditos y sección Acerca de, avisador automático de actualizaciones, Wokiin Style reactivo a la música y mejoras de almacenamiento."
+  "notes": "Versión 1.2.1: Botón Anterior en el mini-reproductor, controles visibles siempre en pantalla completa (Anterior, Pausa/Play, Siguiente y barra de tiempo, con opción para ocultarlos) y pestañas Letras / A continuación / Relacionado siempre activas bajo la flecha."
 }
